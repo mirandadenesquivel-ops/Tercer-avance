@@ -1,0 +1,95 @@
+:root {
+    --font-body: "Montserrat", sans-serif;
+    --font-heading: "Tinos", serif;
+
+    --color-primary: #ab3016; 
+    --color-secondary: #000000;
+    --color-bg: #E8E0DF;       
+    --color-text: #000000;    
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-body);
+}
+
+
+.hero {
+    position: relative;
+    text-align: center;
+    background-color: #E8E0DF;
+    padding: 120px 0 160px;
+    overflow: hidden;
+}
+
+.hero-title {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 150px;
+    color: #ab3016;
+    text-transform: uppercase;
+    margin: 0;
+    line-height: 0.75;
+}
+
+.hero-image-wrapper {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -55%);
+    z-index: 2;
+}
+
+.hero-image {
+    width: 430px;
+    pointer-events: none;
+}
+
+.line-2 {
+    margin-top: 180px;
+}
+
+.about-section {
+    background-color: #E8E0DF;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 120px;
+    gap: 60px;
+}
+
+.about-text {
+    max-width: 55%;
+}
+
+.about-title {
+    font-family: var(--font-heading);
+    font-size: 32px;
+    color: var(--color-primary);
+    margin-bottom: 25px;
+}
+
+.about-paragraph {
+    font-family: var(--font-body);
+    font-size: 20px;
+    line-height: 1.6;
+    color: var(--color-text);
+}
+
+.about-photo-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.about-photo {
+    width: 280px;
+    border-radius: 16px;
+    object-fit: cover;
+}
